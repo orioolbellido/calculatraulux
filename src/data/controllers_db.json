@@ -1,0 +1,65 @@
+[
+  {
+    "id": "vx400",
+    "name": "NovaStar VX400-PRO",
+    "type": "All-in-One",
+    "ports": 4,
+    "max_resolution_supported": 2600000,
+    "max_width": 3840,
+    "max_height": 3840
+  },
+  {
+    "id": "vx600",
+    "name": "NovaStar VX600-PRO",
+    "type": "All-in-One",
+    "ports": 6,
+    "max_resolution_supported": 3900000,
+    "max_width": 10240,
+    "max_height": 8192
+  },
+  {
+    "id": "vx1000",
+    "name": "NovaStar VX1000-PRO",
+    "type": "All-in-One",
+    "ports": 10,
+    "max_resolution_supported": 6500000,
+    "max_width": 10240,
+    "max_height": 8192
+  },
+  {
+    "id": "mctrl4k",
+    "name": "NovaStar MCTRL4K",
+    "type": "Independent Controller",
+    "ports": 16,
+    "max_resolution_supported": 8300000,
+    "max_width": 7680,
+    "max_height": 7680
+  },
+  {
+    "id": "vx2000pro",
+    "name": "NovaStar VX2000-PRO",
+    "type": "All-in-One",
+    "ports": 20,
+    "max_resolution_supported": 13000000,
+    "max_width": 16384,
+    "max_height": 8192
+  },
+  {
+    "id": "mx40pro",
+    "name": "NovaStar MX40-PRO",
+    "type": "Flagship 4K Controller",
+    "ports": 20,
+    "max_resolution_supported": 13000000,
+    "max_width": 16384,
+    "max_height": 8192
+  },
+  {
+    "id": "h_series",
+    "name": "NovaStar H-Series (H2/H5/H9)",
+    "type": "Video Splicer",
+    "ports": 32,
+    "max_resolution_supported": 20000000,
+    "max_width": 16384,
+    "max_height": 16384
+  }
+]
